@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Undangan Pernikahan | Ropi Ardani & Ayu Santika</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:#faf8f5;
+
+color:#333;
+
+overflow-x:hidden;
+
+}
+
+section{
+
+padding:80px 20px;
+
+}
+
+.container{
+
+max-width:1000px;
+
+margin:auto;
+
+}
+
+h1,h2,h3{
+
+font-family:'Great Vibes',cursive;
+
+font-weight:normal;
+
+}
+
+.cover{
+
+height:100vh;
+
+background:url("images/background.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+position:relative;
+
+}
+
+.cover::before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+top:0;
+
+right:0;
+
+bottom:0;
+
+background:rgba(0,0,0,.55);
+
+}
+
+.cover-content{
+
+position:relative;
+
+text-align:center;
+
+color:#fff;
+
+z-index:10;
+
+}
+
+.cover-content h3{
+
+font-size:35px;
+
+}
+
+.cover-content h1{
+
+font-size:70px;
+
+margin:20px 0;
+
+}
+
+.cover-content p{
+
+font-size:18px;
+
+margin-bottom:30px;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:15px 35px;
+
+background:#a6a84f;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#b98d1c;
+
+transform:scale(1.05);
+
+}
+
+.ayat{
+
+background:white;
+
+text-align:center;
+
+}
+
+.ayat h2{
+
+font-size:45px;
+
+margin-bottom:20px;
+
+}
+
+.ayat p{
+
+font-size:18px;
+
+line-height:32px;
+
+max-width:800px;
+
+margin:auto;
+
+}
+
+.pasangan{
+
+background:#fffaf7;
+
+}
+
+.cards{
+
+display:flex;
+
+gap:40px;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+margin-top:50px;
+
+}
+
+.card{
+
+width:320px;
+
+background:white;
+
+padding:25px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+text-align:center;
+
+}
+
+.card img{
+
+width:220px;
+
+height:220px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+margin-bottom:20px;
+
+}
+
+.card h2{
+
+font-size:42px;
+
+margin-bottom:10px;
+
+}
+
+.card h4{
+
+margin-top:15px;
+
+color:#888;
+
+font-weight:400;
+
+}
+
+.countdown{
+
+background:#7b6c3d;
+
+color:white;
+
+text-align:center;
+
+}
+
+.timer{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+margin-top:40px;
+
+flex-wrap:wrap;
+
+}
+
+.box{
+
+background:white;
+
+color:#333;
+
+padding:20px;
+
+width:120px;
+
+border-radius:15px;
+
+}
+
+.box h2{
+
+font-size:42px;
+
+font-family:Poppins;
+
+}
+
+.box span{
+
+font-size:16px;
+
+}
+
+.acara{
+
+background:#fff;
+
+}
+
+.timeline{
+
+margin-top:40px;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+.item{
+
+background:#fafafa;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+}
+
+.item h3{
+
+font-size:35px;
+
+margin-bottom:10px;
+
+}
+
+.gallery{
+
+background:#fffaf7;
+
+}
+
+.photos{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:20px;
+
+margin-top:40px;
+
+}
+
+.photos img{
+
+width:100%;
+
+height:280px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+transition:.4s;
+
+cursor:pointer;
+
+}
+
+.photos img:hover{
+
+transform:scale(1.05);
+
+}
+
+.rekening{
+
+background:white;
+
+text-align:center;
+
+}
+
+.bank{
+
+max-width:500px;
+
+margin:auto;
+
+background:#969fb6;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+
+}
+
+.bank h3{
+
+font-size:40px;
+
+}
+
+.bank h2{
+
+font-family:Poppins;
+
+margin:20px 0;
+
+}
+
+footer{
+
+background:#222;
+
+color:white;
+
+padding:50px 20px;
+
+text-align:center;
+
+}
+
+@media(max-width:700px){
+
+.cover-content h1{
+
+font-size:50px;
+
+}
+
+.card{
+
+width:100%;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- COVER -->
+
+<section class="cover">
+
+<div class="cover-content">
+
+<h3>The Wedding Of</h3>
+
+<h1>Ropi Ardani & Ayu Santika</h1>
+
+<p>Kamis, 24 September 2026</p>
+
+<a href="#ayat" class="btn">Buka Undangan</a>
+
+</div>
+
+</section>
+
+<!-- AYAT -->
+
+<section class="ayat" id="ayat">
+
+<div class="container">
+
+<h2>بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</h2>
+
+<p>
+
+"Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang."
+
+<br><br>
+
+<b>(QS. Ar-Rum : 21)</b>
+
+</p>
+
+</div>
+
+</section>
+
+<!-- MEMPELAI -->
+
+<section class="pasangan">
+
+<div class="container">
+
+<center>
+
+<h1 style="font-size:60px">Mempelai</h1>
+
+<p>Dengan memohon rahmat Allah SWT kami mengundang Bapak/Ibu/Saudara/i.</p>
+
+</center>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="images/mempelai pria.jpg">
+
+<h2>Ropi Ardani</h2>
+
+<p>Putra Ketiga</p>
+
+<h4>Bapak Joni & Ibu Imas</h4>
+
+</div>
+
+<div class="card">
+
+<img src="images/mempelai wanita.jpg">
+
+<h2>Ayu Santika</h2>
+
+<p>Putri Pertama</p>
+
+<h4>Bapak Suyanto & Ibu Nanik Suyanti</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- COUNTDOWN -->
+
+<section class="countdown">
+
+<div class="container">
+
+<h1 style="font-size:60px">Menuju Hari Bahagia</h1>
+
+<div class="timer">
+
+<div class="box">
+<h2 id="day">53</h2>
+<span>Hari</span>
+</div>
+
+<div class="box">
+<h2 id="hour">00</h2>
+<span>Jam</span>
+</div>
+
+<div class="box">
+<h2 id="minute">00</h2>
+<span>Menit</span>
+</div>
+
+<div class="box">
+<h2 id="second">00</h2>
+<span>Detik</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ACARA -->
+
+<section class="acara">
+
+<div class="container">
+
+<center>
+
+<h1 style="font-size:60px">Rangkaian Acara</h1>
+
+</center>
+
+<div class="timeline">
+
+<div class="item">
+
+<h3>Akad Nikah</h3>
+
+<p>
+
+📅 Kamis, 24 September 2026
+
+<br><br>
+
+🕘 08.00 WIB
+
+<br><br>
+
+📍 Desa Marga Sakti
+
+</p>
+
+</div>
+
+<div class="item">
+
+<h3>Ngunduh Mantu</h3>
+
+<p>
+
+🎵 Rudi Musik
+
+<br><br>
+
+📅 Kamis, 24 September 2026
+
+<br><br>
+
+🕛 08.00 WIB - Selesai
+
+<br><br>
+
+📍 Sp 1 Desa Marga Sakti blok A Bandung
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALERI -->
+
+<section class="gallery">
+
+<div class="container">
+
+<center>
+
+<h1 style="font-size:60px">Galeri Foto</h1>
+
+</center>
+
+<div class="photos">
+
+<img src="images/img1.jpg">
+
+<img src="images/img2.jpg">
+
+<img src="images/img3.jpg">
+
+<img src="images/img4.jpg">
+
+<img src="images/img5.jpg">
+
+<img src="images/img6.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- LOKASI -->
+
+<section class="acara">
+
+<div class="container">
+
+<center>
+
+<h1 style="font-size:60px">Lokasi Acara</h1>
+
+<p>Desa Marga Sakti</p>
+
+<p>Sp 1 Desa Marga Sakti blok A Bandung</p>
+
+<br>
+
+<a class="btn"
+href="https://maps.app.goo.gl/EwGy4tYCUpmRm9yi6?g_st=ac"
+target="_blank">
+
+Buka Google Maps
+
+</a>
+
+</center>
+
+</div>
+
+</section>
+
+<!-- REKENING -->
+
+<section class="rekening">
+
+<div class="container">
+
+<h1 style="font-size:60px">
+
+Wedding Gift
+
+</h1>
+
+<br>
+
+<div class="bank">
+
+<h3>DANA</h3>
+
+<h2>0831-5191-3360</h2>
+
+<p>ropi Ardani</p>
+
+</div>
+
+</div>
+
+</section>
+<!-- UCAPAN & DOA -->
+
+<section class="ayat">
+
+<div class="container">
+
+<h1 style="font-size:60px">
+
+Ucapan & Doa
+
+</h1>
+
+<p>
+Berikan ucapan dan doa terbaik untuk kedua mempelai.
+Semoga menjadi keluarga yang sakinah, mawaddah, warahmah.
+</p>
+
+<br>
+
+<form>
+
+<input type="text" 
+placeholder="Nama Anda"
+style="padding:15px;width:80%;border-radius:10px;border:1px solid #883e3e;">
+
+<br><br>
+
+<textarea 
+placeholder="Tulis ucapan dan doa..."
+style="padding:15px;width:80%;height:120px;border-radius:10px;border:1px solid #814242;">
+</textarea>
+
+<br><br>
+
+<button class="btn" type="button">
+Kirim Doa
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- TERIMAKASIH -->
+
+<footer>
+
+<h1 style="font-size:60px">
+Terima Kasih
+</h1>
+
+<p>
+
+Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.
+
+</p>
+
+<br>
+
+<p>
+Wassalamu'alaikum Warahmatullahi Wabarakatuh
+</p>
+
+<br>
+
+<h3>
+Ropi & Ayu ❤️
+</h3>
+
+</footer>
+
+
+<!-- MUSIK -->
+
+<audio id="musik" autoplay loop>
+
+<source src="audio/ssstik.io_1785645868197.mp3" type="audio/mp3">
+
+</audio>
+
+
+<!-- TOMBOL MUSIK -->
+
+<button onclick="playMusic()" 
+style="
+position:fixed;
+bottom:20px;
+right:20px;
+width:55px;
+height:55px;
+border-radius:50%;
+border:none;
+background:#d4af37;
+color:white;
+font-size:25px;
+z-index:999;
+">
+
+🎵
+
+</button>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+
+// COUNTDOWN
+
+let tanggalNikah = new Date("December 20, 2026 09:00:00").getTime();
+
+
+setInterval(function(){
+
+
+let sekarang = new Date().getTime();
+
+
+let jarak = tanggalNikah - sekarang;
+
+
+let hari = Math.floor(
+jarak/(1000*60*60*24)
+);
+
+
+let jam = Math.floor(
+(jarak%(1000*60*60*24))/(1000*60*60)
+);
+
+
+let menit = Math.floor(
+(jarak%(1000*60*60))/(1000*60)
+);
+
+
+let detik = Math.floor(
+(jarak%(1000*60))/1000
+);
+
+
+
+document.getElementById("day").innerHTML=hari;
+
+document.getElementById("hour").innerHTML=jam;
+
+document.getElementById("minute").innerHTML=menit;
+
+document.getElementById("second").innerHTML=detik;
+
+
+},1000);
+
+
+
+
+// MUSIK
+
+function playMusic(){
+
+let musik=document.getElementById("musik");
+
+musik.play();
+
+}
+
+
+
+
+// EFEK BUNGA JATUH
+
+
+function bunga(){
+
+let bunga=document.createElement("div");
+
+
+bunga.innerHTML="🌸";
+
+
+bunga.style.position="fixed";
+
+bunga.style.top="-20px";
+
+bunga.style.left=Math.random()*100+"%";
+
+bunga.style.fontSize=
+(Math.random()*20+20)+"px";
+
+
+bunga.style.zIndex="999";
+
+
+bunga.style.animation=
+"jatuh 6s linear";
+
+
+document.body.appendChild(bunga);
+
+
+setTimeout(()=>{
+
+bunga.remove();
+
+},6000);
+
+
+}
+
+
+setInterval(bunga,500);
+
+
+
+</script>
+
+
+<style>
+
+
+@keyframes jatuh{
+
+from{
+
+transform:translateY(-50px)
+rotate(0deg);
+
+}
+
+
+to{
+
+transform:translateY(110vh)
+rotate(360deg);
+
+}
+
+}
+
+
+input,textarea{
+
+font-family:Poppins;
+
+}
+
+
+</style>
+
+
+
+</body>
+
+</html>
